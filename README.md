@@ -76,7 +76,7 @@ Steps 1 to 3 happen in Tukey. Steps 4 to 7 can happen in your assistant. The two
 - **YouTube and Instagram.** TikTok and other platforms are not available.
 - **YouTube** connects through Google, which confirms that you manage the channel.
 - **Instagram needs no Instagram login.** You submit a public Instagram account. Tukey reads at most 12 public Reels chosen from at most 48 observed, once, and you confirm the result. Neither public readability nor your confirmation verifies control or ownership of the account. Tukey receives no Instagram access token and reads no private Instagram data or direct messages.
-- **Open registration.** Sign up at https://tukey.ai/sign-up with Google or email and password. No invitation and no payment card are needed to begin. New accounts receive three days of free access that never enrolls or charges you automatically, and Welcome Credits. See https://tukey.ai/pricing for current plans, included use and Credits. If a Tukey account does not currently have access, authorization cannot complete and no account or channel data is returned.
+- **Open registration.** Sign up at https://tukey.ai/sign-up with Google or email and password. No invitation and no payment card are needed to begin. New accounts receive seven days of free access. See https://tukey.ai/pricing for current plans, included use and Credits. If a Tukey account does not currently have access, authorization cannot complete and no account or channel data is returned.
 - **One connected creator account** per Tukey account.
 
 ## Connect Tukey to Claude
@@ -87,20 +87,25 @@ Tukey has a public listing in the Claude Connectors Directory: **https://claude.
 - **As a custom connector (Pro and Max).** Customize > Connectors > + Add > Add custom connector. Enter `https://www.tukey.ai/mcp` and continue with the OAuth settings Claude detects.
 - **Team and Enterprise.** An Owner, or another role your organization authorizes, first adds the connector under Organization settings > Connectors with the same server address. Members then connect it under Customize > Connectors.
 
-## Connect Tukey to ChatGPT (custom MCP server)
+## Connect Tukey to ChatGPT
 
-Tukey has no verified listing in ChatGPT's app directory. You add it as a custom MCP server from Plugins where your plan and workspace settings allow it. Full custom MCP support, including write actions such as Tukey's two action tools, is available on ChatGPT Business, Enterprise and Edu, on ChatGPT web only. Menu labels may vary while these features are in beta.
+Tukey has a public ChatGPT Plugin listing: **https://chatgpt.com/plugins/plugin_asdk_app_6ad26f6ca3e88191b8f329c1e7868732**. Whether you can install and use the ChatGPT Plugin depends on your ChatGPT plan, workspace, role and region. Menu labels may vary.
+
+- **From the public Plugin listing.** Open the listing, or find Tukey under Plugins in ChatGPT, and sign in to ChatGPT if asked. Select Install plugin if it is shown, then follow ChatGPT's prompts; if ChatGPT asks you to connect Tukey, select Connect. When ChatGPT sends you to Tukey, sign in, check Tukey's consent page and approve access. In a managed workspace, an admin may need to make Tukey available first. Availability can differ by plan, workspace, role, region and device.
+
+### As a custom MCP server, where your workspace allows it
+
+A ChatGPT Business, Enterprise or Edu workspace can also add Tukey by server address. Full custom MCP support, including write actions such as Tukey's two action tools, is available on those plans on ChatGPT web only.
 
 - **Who can add it.** On Business, only workspace admins and owners can add and publish it. On Enterprise and Edu, admins and owners can add and test it, and admins can let selected members add it through role-based access control (the Create plugins with MCPs permission); only admins and owners can publish it for the workspace.
 - **Adding it.** On ChatGPT web, open Plugins, select + and then Add custom MCP server. Name it Tukey, enter `https://www.tukey.ai/mcp` under Connection and set authentication to OAuth. Review the risk warning, select I understand and want to continue, then select Create as a plugin and review the discovered tools. Developer mode is not needed.
 - **Using it.** Install the plugin, or find it under Settings > Plugins once an admin or owner has published it. In a new chat, type @ and select Tukey. When ChatGPT sends you to Tukey, sign in and approve Tukey's consent page.
-- **Pro.** OpenAI lets Pro users connect custom MCP servers with read/fetch permissions only. Tukey has not separately canary-tested the Pro surface, so do not rely on the two action tools being available there.
-- **Other plans.** If the plan does not offer custom MCP servers, Tukey cannot be connected to ChatGPT yet.
+- **Pro.** OpenAI lets Pro users connect custom MCP servers with read/fetch permissions only, and Tukey has not separately canary-tested Pro, so do not rely on Tukey's two action tools through a custom MCP server there.
 
 ## A creator's workflow, start to finish
 
 1. **Connect in Tukey first.** Sign up, connect your YouTube channel through Google or confirm a public Instagram account, and wait for the profile and the first ideas. Profiling and the first batch take time after an account is connected.
-2. **Add Tukey to your assistant** from the Directory, as a custom connector, or as a ChatGPT custom MCP server. On Tukey's consent page, check that the address shown (for example `claude.ai` or `chatgpt.com`) matches the assistant you are using, read what you are granting, and choose Allow. Nothing is connected until you do.
+2. **Add Tukey to your assistant** from the Claude Connectors Directory or the ChatGPT Plugin listing, as a Claude custom connector, or as a ChatGPT custom MCP server. On Tukey's consent page, check that the address shown (for example `claude.ai` or `chatgpt.com`) matches the assistant you are using, read what you are granting, and choose Allow. Nothing is connected until you do.
 3. **Ask what to make next.** Your assistant lists Tukey's current ideas for your account, grouped as timely, evergreen or early-watch. Early-watch items are signals to follow, not recommendations.
 4. **Examine one idea.** Ask why it fits your account and, for a timely idea, why now. Where Tukey has no such explanation for an idea, a good assistant says so. Ask for the evidence: Tukey returns the dated public sources (community, title, link) behind that idea. Some ideas rest on account fit alone and carry no citations; a good assistant says so instead of inventing sources.
 5. **Decide, explicitly.** Say "mark it as weak", "keep it", "reject it" or "start it in Tukey". Only then does the assistant call an action tool. A rating replaces any earlier rating of that idea; a reject can keep that idea and its topic from being suggested for a while. Starting an idea opens its Tukey video workspace, saves the idea (replacing any earlier rating) and returns a link; starting it again returns the same workspace.
@@ -146,7 +151,7 @@ What the recording shows:
 - Claude's answer lists three ideas for the channel, all evergreen.
 - For one idea, Claude reads the evidence: five dated posts, each with its link.
 
-The recording ends before any idea is rated, started or chosen, and it establishes no video-performance result. It shows Claude only; for ChatGPT, see [Connect Tukey to ChatGPT](#connect-tukey-to-chatgpt-custom-mcp-server) above.
+The recording ends before any idea is rated, started or chosen, and it establishes no video-performance result. It shows Claude only; for ChatGPT, see [Connect Tukey to ChatGPT](#connect-tukey-to-chatgpt) above.
 
 EJ Zhang's written account of the same workflow: [What video should I make next for my channel?](https://tukey.ai/blog/what-video-should-i-make-next-for-my-channel)
 
@@ -197,8 +202,8 @@ Both action tools change only your private Tukey account. Creator-account conten
 
 ## Troubleshooting
 
-- **Cannot find the setup menu.** Labels vary by plan and while these features are in beta. In ChatGPT, open Plugins on ChatGPT web. On ChatGPT Business, only admins or owners can add and publish custom MCP connections. On Enterprise or Edu, admins may also authorize selected members to add them, but only admins or owners may publish them; in Claude Team or Enterprise an Owner adds the connector first.
-- **Action tools missing.** ChatGPT capabilities depend on plan and workspace controls; Pro may be limited to read/fetch. Rating and starting always remain available inside Tukey.
+- **Cannot find Tukey or the setup menu.** Labels vary by plan and device. In ChatGPT, open Tukey's Plugin listing at https://chatgpt.com/plugins/plugin_asdk_app_6ad26f6ca3e88191b8f329c1e7868732 or look for Tukey under Plugins. If it is not shown, or is marked Disabled by admin, it may not be available for your plan, workspace, role or region; in a managed workspace, ask an admin to make it available. For a custom MCP server, on ChatGPT Business only admins or owners can add and publish custom MCP connections. On Enterprise or Edu, admins may also authorize selected members to add them, but only admins or owners may publish them; in Claude Team or Enterprise an Owner adds the connector first.
+- **Action tools missing.** ChatGPT capabilities depend on plan and workspace controls. Through a custom MCP server, Pro may be limited to read/fetch. Rating and starting always remain available inside Tukey.
 - **Could not reach Tukey or sign-in failed.** Check that the address is exactly `https://www.tukey.ai/mcp`, then connect again. If you had already approved consent, remove the connection in the assistant, disconnect it in Tukey's Connections page, and connect again.
 - **Consent page says the account has no access.** Contact support@tukey.ai from the address on your Tukey account.
 - **Tukey says there is no channel.** Connect a YouTube channel through Google, or submit a public Instagram account and confirm it after Tukey reads it.
