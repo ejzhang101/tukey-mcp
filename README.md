@@ -2,7 +2,7 @@
 
 # Tukey MCP: decide what video or Reel to make next
 
-Tukey helps a creator decide what video or Reel to make next for their **own** connected YouTube channel or confirmed public Instagram account. It studies that one account, watches the communities its audience lives in, and proposes specific ideas. Each idea has a working title and premise and states how much dated evidence backs it, which can be none; where Tukey has them, it adds an angle, a hook, why the idea fits the account and, for a timely idea, why now. Tukey surfaces. The creator decides.
+Tukey helps creators decide what video or Reel to make next for their **own** connected YouTube channel or confirmed public Instagram account. It brings together account context, timely and evergreen opportunities, and dated evidence where available, while keeping early-watch signals separate. Tukey surfaces. The creator decides.
 
 This repository is the public quickstart for connecting Tukey to an AI assistant over the Model Context Protocol (MCP). The maintained setup and support guide is **https://tukey.ai/support**; where this page and that guide differ, the guide is authoritative.
 
@@ -46,7 +46,7 @@ Last verified against the live product: **2026-11-13**.
 ```mermaid
 flowchart TD
     A["1. Create a Tukey account<br/>tukey.ai/sign-up · Google or email · no card"] --> B["2. Connect one creator account<br/>YouTube through Google, or a public Instagram account you confirm after Tukey reads it"]
-    B --> C["3. Tukey profiles the account and proposes ideas<br/>working title · premise · evidence count<br/>angle · hook · fit · why now, where available"]
+    B --> C["3. Tukey profiles the account and proposes ideas<br/>account-fit video and Reel ideas<br/>details and dated sources where available"]
     C --> D["4. Add Tukey to Claude or ChatGPT<br/>sign in to Tukey and approve the consent page"]
     D --> E["5. Ask your assistant<br/>what should I make next?"]
     E --> F["Examine one idea<br/>fit and why now, if given · dated evidence, if any"]
@@ -61,7 +61,7 @@ flowchart TD
 
 1. Create a Tukey account at tukey.ai/sign-up with Google or email and password. No card.
 2. Connect one creator account: a YouTube channel through Google, or a public Instagram account you confirm after Tukey reads it.
-3. Tukey profiles the account and proposes ideas. Each has a working title, a premise and a count of its dated evidence, which can be zero; where Tukey has them, it also has an angle, a hook, why it fits and, for a timely idea, why now.
+3. Tukey profiles the account and proposes ideas that fit it. Working titles, premises, angles, hooks and explanations appear where available; dated sources can be opened for ideas that have them.
 4. Add Tukey to Claude or ChatGPT; sign in to Tukey and approve the consent page.
 5. Ask your assistant what you should make next.
 6. Examine one idea: why it fits and, for a timely idea, why now, where Tukey gives them, and the dated evidence behind it, if it has any.
@@ -172,7 +172,7 @@ All six carry MCP tool annotations and can be read before connecting in the [ser
 | Tool | What it returns |
 | --- | --- |
 | `get_channel_profile` | Tukey's profile of the connected account: what it is about, its content pillars, formats, recurring series, voice, hooks and intended audience. For a YouTube channel it includes subscriber and video counts; for an Instagram account, its handle, profile address, display name, and public follower and post counts. |
-| `list_video_opportunities` | The current video or Reel ideas for the account, grouped as timely, evergreen or early-watch. Each has a working title, a premise and how much evidence backs it; where Tukey has them, it also has an angle, a hook, why it fits and, for a timely idea, why now. Any of those can be empty, and some ideas carry no citations. Early-watch items are signals to follow, not make-now recommendations. |
+| `list_video_opportunities` | The current video or Reel ideas for the account, grouped as timely, evergreen or early-watch. Each has an evidence count, which can be zero. Working titles, premises, angles, hooks and fit explanations appear where available; timely ideas may also explain why now. Some ideas carry no citations. Early-watch items are signals to follow, not make-now recommendations. |
 | `get_opportunity_evidence` | The dated public sources behind one idea (community, title, link). Takes an idea id from `list_video_opportunities`. |
 
 ### Action tools (change your Tukey account; used only on your explicit request)
